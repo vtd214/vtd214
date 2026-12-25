@@ -10,7 +10,7 @@ My main project is a mecanum-wheel AMR. Each layer has its own repository:
 | Layer | Repository | What it does |
 | --- | --- | --- |
 | Robot software | [amr-navigation](https://github.com/vtd214/amr-navigation) | ROS 2 workspace: bringup, LiDAR selection, SLAM, scan safety zones, simulation |
-| Motor control | [STM32_OMMI](https://github.com/vtd214/STM32_OMMI) | STM32F401 firmware: four-wheel PID with calibrated feedforward, UART protocol, watchdog |
+| Motor control | [stm32-mecanum-controller](https://github.com/vtd214/stm32-mecanum-controller) | STM32F401 firmware: four-wheel PID with calibrated feedforward, UART protocol, watchdog |
 | Sensor calibration | [IMU_Calibration_BMI088-](https://github.com/vtd214/IMU_Calibration_BMI088-) | Browser tool for BMI088 calibration and Allan deviation analysis |
 | Operator display | [TIV-AMR-Status-Display](https://github.com/vtd214/TIV-AMR-Status-Display) | ESP32 touchscreen showing live robot telemetry |
 
